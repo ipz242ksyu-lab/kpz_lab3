@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="task 1/task 1.csproj" />
+  <Project Path="task 2/task 2.csproj" />
+  <Project Path="task 3/task 3.csproj" />
+  <Project Path="task 4/task 4.csproj" />
+  <Project Path="task 5/task 5.csproj" />
+  <Project Path="task 6/task 6.csproj" />
+</Solution>
